@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="MORVELI - La mejor tecnología en celulares, precios justos y garantía total" />
+  <meta name="theme-color" content="#0B1F3A" />
+  <title>MORVELI - Tienda de Celulares</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loader-spinner"></div>
+</div>
+
+<button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<header>
+  <div class="header-container">
+    <a href="#" class="logo">MORVELI</a>
+    <nav class="nav-menu" id="navMenu">
+      <a href="#inicio" class="nav-link">Inicio</a>
+      <a href="#productos" class="nav-link">Productos</a>
+      <a href="#beneficios" class="nav-link">Beneficios</a>
+      <a href="#testimonios" class="nav-link">Testimonios</a>
+      <a href="#contacto" class="nav-link">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Modo oscuro">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="cart-btn" aria-label="Carrito">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="hero-slider" id="heroSlider">
+    <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1920&q=80')">
+      <div class="hero-content">
+        <span class="hero-badge">Nueva Colección 2026</span>
+        <h1 class="hero-title">La mejor tecnología<br>en tus manos</h1>
+        <p class="hero-subtitle">Celulares modernos, precios justos y garantía total</p>
+        <div class="hero-buttons">
+          <a href="#productos" class="btn btn-primary">Explorar tienda</a>
+          <a href="#beneficios" class="btn btn-outline">Ver beneficios</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=1920&q=80')">
+      <div class="hero-content">
+        <span class="hero-badge">5G Ultra Rápido</span>
+        <h1 class="hero-title">Conectividad que<br>transforma tu mundo</h1>
+        <p class="hero-subtitle">Velocidad extrema con diseño premium elegante</p>
+        <div class="hero-buttons">
+          <a href="#productos" class="btn btn-primary">Ver ofertas</a>
+          <a href="#contacto" class="btn btn-outline">Contáctanos</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=1920&q=80')">
+      <div class="hero-content">
+        <span class="hero-badge">Hasta 40% OFF</span>
+        <h1 class="hero-title">Ofertas exclusivas<br>por tiempo limitado</h1>
+        <p class="hero-subtitle">Los mejores precios del mercado con garantía MORVELI</p>
+        <div class="hero-buttons">
+          <a href="#productos" class="btn btn-primary">Comprar ahora</a>
+          <a href="#testimonios" class="btn btn-outline">Ver opiniones</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-dots" id="heroDots"></div>
+  <button class="hero-arrow hero-arrow-prev" id="heroPrev"><i class="fas fa-chevron-left"></i></button>
+  <button class="hero-arrow hero-arrow-next" id="heroNext"><i class="fas fa-chevron-right"></i></button>
+</section>
+
+<section class="section section-products" id="productos">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Productos</span>
+      <h2 class="section-title">Productos Destacados</h2>
+      <p class="section-desc">Descubre nuestra selección de smartphones premium</p>
+    </div>
+
+    <div class="products">
+      <div class="card" data-delay="0">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1512499617640-c2f999098c26?w=600&q=80" alt="Smartphone X Pro" loading="lazy">
+          <div class="card-badge">Más vendido</div>
+        </div>
+        <div class="card-content">
+          <h4>Smartphone X Pro</h4>
+          <p class="price">$799</p>
+          <p class="card-desc">Alta potencia, cámara profesional y batería duradera.</p>
+          <button class="btn btn-add" data-product="Smartphone X Pro">
+            <i class="fas fa-shopping-cart"></i> Agregar
+          </button>
+        </div>
+      </div>
+
+      <div class="card" data-delay="100">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=600&q=80" alt="MORVELI Ultra 5G" loading="lazy">
+          <div class="card-badge">Nuevo</div>
+        </div>
+        <div class="card-content">
+          <h4>MORVELI Ultra 5G</h4>
+          <p class="price">$999</p>
+          <p class="card-desc">Velocidad extrema con diseño premium elegante.</p>
+          <button class="btn btn-add" data-product="MORVELI Ultra 5G">
+            <i class="fas fa-shopping-cart"></i> Agregar
+          </button>
+        </div>
+      </div>
+
+      <div class="card" data-delay="200">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=600&q=80" alt="Eco Smart Lite" loading="lazy">
+          <div class="card-badge">Económico</div>
+        </div>
+        <div class="card-content">
+          <h4>Eco Smart Lite</h4>
+          <p class="price">$399</p>
+          <p class="card-desc">Económico, eficiente y perfecto para el día a día.</p>
+          <button class="btn btn-add" data-product="Eco Smart Lite">
+            <i class="fas fa-shopping-cart"></i> Agregar
+          </button>
+        </div>
+      </div>
+
+      <div class="card" data-delay="300">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&q=80" alt="MORVELI Fold Z" loading="lazy">
+          <div class="card-badge">Premium</div>
+        </div>
+        <div class="card-content">
+          <h4>MORVELI Fold Z</h4>
+          <p class="price">$1,299</p>
+          <p class="card-desc">Pantalla plegable, innovación y estilo único.</p>
+          <button class="btn btn-add" data-product="MORVELI Fold Z">
+            <i class="fas fa-shopping-cart"></i> Agregar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="benefits" id="beneficios">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Beneficios</span>
+      <h2 class="section-title">¿Por qué elegir MORVELI?</h2>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card" data-delay="0">
+        <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3 class="benefit-number"><span class="counter" data-target="12">0</span>+</h3>
+        <p class="benefit-label">Meses de Garantía</p>
+        <p class="benefit-desc">Cobertura total en todos los equipos</p>
+      </div>
+      <div class="benefit-card" data-delay="100">
+        <div class="benefit-icon"><i class="fas fa-truck"></i></div>
+        <h3 class="benefit-number"><span class="counter" data-target="24">0</span>h</h3>
+        <p class="benefit-label">Envíos Rápidos</p>
+        <p class="benefit-desc">Entrega en todo el país</p>
+      </div>
+      <div class="benefit-card" data-delay="200">
+        <div class="benefit-icon"><i class="fas fa-lock"></i></div>
+        <h3 class="benefit-number"><span class="counter" data-target="100">0</span>%</h3>
+        <p class="benefit-label">Pago Seguro</p>
+        <p class="benefit-desc">Protección en todas tus compras</p>
+      </div>
+      <div class="benefit-card" data-delay="300">
+        <div class="benefit-icon"><i class="fas fa-headset"></i></div>
+        <h3 class="benefit-number"><span class="counter" data-target="247">0</span></h3>
+        <p class="benefit-label">Soporte 24/7</p>
+        <p class="benefit-desc">Asistencia técnica permanente</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-testimonials" id="testimonios">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Testimonios</span>
+      <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card" data-delay="0">
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testimonial-text">"Excelente servicio y calidad. Mi MORVELI Ultra 5G llegó antes de lo esperado. Totalmente recomendado."</p>
+        <div class="testimonial-author">
+          <img src="https://i.pravatar.cc/80?img=1" alt="Cliente" loading="lazy">
+          <div>
+            <h4>Carlos Mendoza</h4>
+            <span>Comprador verificado</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card" data-delay="100">
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testimonial-text">"Compré el Eco Smart Lite y superó mis expectativas. La batería dura muchísimo. Precio insuperable."</p>
+        <div class="testimonial-author">
+          <img src="https://i.pravatar.cc/80?img=5" alt="Cliente" loading="lazy">
+          <div>
+            <h4>María García</h4>
+            <span>Compradora verificada</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card" data-delay="200">
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+        </div>
+        <p class="testimonial-text">"Atención al cliente excepcional. Me ayudaron a elegir el equipo perfecto para mis necesidades. Volveré a comprar."</p>
+        <div class="testimonial-author">
+          <img src="https://i.pravatar.cc/80?img=3" alt="Cliente" loading="lazy">
+          <div>
+            <h4>Andrés Ruiz</h4>
+            <span>Comprador verificado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-newsletter" id="contacto">
+  <div class="container">
+    <div class="newsletter-content">
+      <h2>¿Listo para actualizarte?</h2>
+      <p>Suscríbete y recibe ofertas exclusivas directamente en tu correo</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Tu correo electrónico" required>
+        <button type="submit" class="btn btn-primary">Suscribirme</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>MORVELI</h3>
+        <p>Tecnología de punta al alcance de todos. Tu tienda de confianza en celulares.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Productos</h4>
+        <a href="#">Smartphones</a>
+        <a href="#">Accesorios</a>
+        <a href="#">Ofertas</a>
+        <a href="#">Novedades</a>
+      </div>
+      <div class="footer-links">
+        <h4>Soporte</h4>
+        <a href="#">Centro de ayuda</a>
+        <a href="#">Garantía</a>
+        <a href="#">Devoluciones</a>
+        <a href="#">Contacto</a>
+      </div>
+      <div class="footer-links">
+        <h4>Contacto</h4>
+        <a href="#"><i class="fas fa-phone"></i> +1 555-1234</a>
+        <a href="#"><i class="fas fa-envelope"></i> hola@morveli.com</a>
+        <a href="#"><i class="fas fa-map-marker-alt"></i> CDMX, México</a>
+        <a href="#"><i class="fas fa-clock"></i> Lun-Sáb 9am-8pm</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 MORVELI - Todos los derechos reservados</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
